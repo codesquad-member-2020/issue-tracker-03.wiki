@@ -29,3 +29,78 @@
 - 컨디션
 
 </details>
+
+<details markdown="1">
+<summary>20.06.10 일일 스크럼</summary>
+
+### baekCo
+- 어제 한 일
+- 오늘 할 일
+- 컨디션
+
+### Han
+- 어제 한 일
+- 오늘 할 일
+- 컨디션
+
+### Sunny
+- 어제 한 일
+- 오늘 할 일
+- 컨디션
+
+### Zello
+- 어제 한 일
+- 오늘 할 일
+- 컨디션
+
+</details>
+
+<details markdown="1">
+<summary>20.06.11 일일 스크럼</summary>
+
+### baekCo
+- 어제 한 일
+- 오늘 할 일
+- 컨디션
+
+### Han
+- 어제 한 일
+- 오늘 할 일
+- 컨디션
+
+### Sunny
+- 어제 한 일
+- 오늘 할 일
+- 컨디션
+
+### Zello
+- 어제 한 일
+- 오늘 할 일
+- 컨디션
+
+</details>
+
+<details markdown="1">
+<summary>20.06.12 일일 스크럼</summary>
+
+### baekCo
+- 어제 한 일
+- 오늘 할 일
+- 컨디션
+
+### Han
+- 어제 한 일
+- 오늘 할 일
+- 컨디션
+
+### Sunny
+- 어제 한 일
+- 오늘 할 일
+- 컨디션
+
+### Zello
+- 어제 한 일
+- 오늘 할 일
+- 컨디션
+
+</details>
