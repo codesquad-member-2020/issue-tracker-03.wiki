@@ -4,12 +4,12 @@
 
 | 타입 | 설명 |
 |--|--|
-|Feat|새로운 기능 추가
-|Fix|버그, 에러 수정
-|Refactor|코드 리팩토링
-|Style|코드 포맷팅 (코드 변경이 없는 경우)
-|Modify|수정
-|Chore|빌드 스크립트 수정 등의 기타 작업
+|feat|새로운 기능 추가
+|fix|버그, 에러 수정
+|refactor|코드 리팩토링
+|style|코드 포맷팅 (코드 변경이 없는 경우)
+|modify|수정
+|chore|빌드 스크립트 수정 등의 기타 작업
 
 ### [**Header] [ClassName] Subject**
 
