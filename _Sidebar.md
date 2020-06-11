@@ -9,3 +9,4 @@
 
 
 #### JPA
+- [Flyway와 JPA ddl-auto의 실행 순서](https://github.com/codesquad-member-2020/issue-tracker-03/wiki/Flyway-%EC%99%80-JPA-ddl-auto-%EC%98%B5%EC%85%98-%EC%88%9C%EC%84%9C)
