@@ -2,6 +2,7 @@
 
 #### 공통
 - [백엔드 협의사항](https://github.com/codesquad-member-2020/issue-tracker-03/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%ED%98%91%EC%9D%98%EC%82%AC%ED%95%AD)
+- [기획서 분석](https://github.com/codesquad-member-2020/issue-tracker-03/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C-%EB%B6%84%EC%84%9D)
 
 
 #### DB
