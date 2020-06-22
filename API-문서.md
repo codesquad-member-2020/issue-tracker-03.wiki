@@ -472,11 +472,15 @@
 ```json
 {
     "success": true,
-    "response": true,
+    "response": {
+        "issueLabelId": 7,
+        "issueId": 1,
+        "labelId": 6
+    },
     "error": null
 }
 ```
-
+- 연결된 issueId, labelId를 반환하고 있습니다.
 
 
 ### 이슈에서 라벨 삭제
