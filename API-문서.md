@@ -23,6 +23,14 @@
 
 
 
+### 라벨
+
+- [라벨 목록](#라벨-목록)
+- [라벨 생성](#라벨-생성)
+- [라벨 조회](#라벨-조회)
+- [라벨 수정](#라벨-수정)
+- [라벨 삭제](#라벨-삭제)
+
 
 
 ### 깃헙 로그인
@@ -273,7 +281,7 @@
 
 ### 댓글 삭제
 
-#### 응답
+#### 요청
 
 - DELETE : `http://15.164.138.255/api/comments/{id}`
 - `{id}` 는 comments의 id
@@ -289,3 +297,155 @@
     "error": null
 }
 ```
+
+
+
+---
+
+### 라벨 목록
+
+#### 요청
+
+- GET :`http://15.164.138.255/api/labels`
+
+
+
+#### 응답
+
+```json
+{
+    "success": true,
+    "response": [
+        {
+            "id": 1,
+            "name": "bug",
+            "description": "Something isn't working",
+            "color": "#d73a4a"
+        },
+        {
+            "id": 2,
+            "name": "documentation",
+            "description": "Improvements or additions to documentation",
+            "color": "#0075ca"
+        },
+        {
+            "id": 3,
+            "name": "question",
+            "description": "Further information is requested",
+            "color": "#d876e3"
+        },
+        {
+            "id": 4,
+            "name": "invalid",
+            "description": "This doesn't seem right",
+            "color": "#e4e669"
+        },
+        {
+            "id": 5,
+            "name": "help wanted",
+            "description": "Extra attention is needed",
+            "color": "#008672"
+        }
+    ],
+    "error": null
+}
+```
+
+
+
+### 라벨 생성
+
+#### 요청
+
+- POST :`http://15.164.138.255/api/labels`
+
+- body
+
+  ```json
+  {
+      "name" : "필수",
+      "description" : "선택사항",
+      "color" : "필수"
+  }
+  ```
+
+  - 필수가 없을 경우 아래와 같은 오류가 발생합니다.
+
+  ```json
+  {
+      "success": false,
+      "response": null,
+      "error": {
+          "message": "[라벨 이름을 입력해주세요, 라벨 색을 입력해주세요]",
+          "status": 400
+      }
+  }
+  ```
+
+#### 응답
+
+```json
+{
+    "success": true,
+    "response": {
+        "labelId": 6
+    },
+    "error": null
+}
+```
+
+
+
+### 라벨 수정
+
+#### 요청
+
+- PUT : `http://15.164.138.255/api/labels/{id}`
+
+- 여기서 `{id}`는 해당 라벨의 id 필드를 말합니다.
+
+- 요청 body
+
+  ```json
+  {
+      "name" : "수정할 이름",
+      "description" : "수정될 설명",
+      "color" : "수정할 색"
+  }
+  ```
+
+  - **이름과 색은 필수입니다.**
+
+#### 응답
+
+```json
+{
+    "success": true,
+    "response": true,
+    "error": null
+}
+```
+
+
+
+### 라벨 삭제
+
+#### 요청
+
+- DELETE : `http://15.164.138.255/api/labels/{id}`
+- 여기서 id는 해당 라벨의 id 필드를 말합니다.
+
+
+
+#### 응답
+
+```json
+{
+    "success": true,
+    "response": true,
+    "error": null
+}
+```
+
+
+
