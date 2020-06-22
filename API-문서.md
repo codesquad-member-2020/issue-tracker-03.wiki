@@ -588,7 +588,7 @@
 
 #### 요청
 
-- POST : `http://15.164.138.255/api/issues/{issueId}?label={labelId}`
+- POST : `http://15.164.138.255/api/issues/{issueId}?labels={labelId}`
 - 어떠한 이슈(issueId)에, 특정 라벨(labelId을 추가한다는 의미
 
 #### 응답
