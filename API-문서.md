@@ -588,28 +588,29 @@
 
 #### 요청
 
-- POST : `http://15.164.138.255/api/issues/{issueId}?labels={labelId}`
-- 어떠한 이슈(issueId)에, 특정 라벨(labelId을 추가한다는 의미
+- POST : `http://15.164.138.255/api/issues/{issueId}/labels/{labelId}`
 
 #### 응답
 
 ```json
 {
     "success": true,
-    "response": true,
+    "response": {
+        "issueLabelId": 4,
+        "issueId": 4,
+        "labelId": 1
+    },
     "error": null
 }
 ```
-
+- 어떠한 이슈(issueId)에, 특정 라벨(labelId)이 추가되었다는 의미
 
 
 ### 이슈에서 라벨 삭제
 
 #### 요청
 
-- DELETE : `http://15.164.138.255/api/issues/{issueId}?label={labelId}`
-
-
+- DELETE : `http://15.164.138.255/api/issues/{issueId}/labels/{labelId}`
 
 #### 응답
 
