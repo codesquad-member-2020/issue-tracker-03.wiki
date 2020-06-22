@@ -465,7 +465,7 @@
 #### 요청
 
 - POST : `http://15.164.138.255/api/issues/{issueId}?label={labelId}`
-- 어떠한 이슈(issueId)에, 특정 라벨(labelId을 추가한다는 의미
+- 어떠한 이슈(issueId)에, 특정 라벨(labelId)을 추가한다는 의미
 
 #### 응답
 
@@ -483,7 +483,7 @@
 
 #### 요청
 
-- DELETE : `http://15.164.138.255/api/issues/{issueId}?label={labelId}`
+- DELETE : `http://15.164.138.255/api/issues/{issueId}/labels/{labelId}`
 
 
 
