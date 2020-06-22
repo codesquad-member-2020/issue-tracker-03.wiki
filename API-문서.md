@@ -7,9 +7,6 @@
 
 #### 응답
 ```json
-// 20200622142511
-// http://localhost:8080/issues
-
 {
   "success": true,
   "response": [
@@ -27,67 +24,7 @@
       "createdTimeAt": "2020-06-22 12:32:12",
       "modifiedTimeAt": "2020-06-22 12:32:12"
     },
-    {
-      "id": 1,
-      "title": "첫번째 이슈입니다",
-      "isOpen": true,
-      "author": {
-        "userId": "sunny1234",
-        "avatarUrl": "url"
-      },
-      "labels": [
-        {
-          "id": 1,
-          "name": "bug",
-          "description": "Something isn't working",
-          "color": "#d73a4a"
-        }
-      ],
-      "createdTimeAt": "2020-06-21 17:46:25",
-      "modifiedTimeAt": "2020-06-21 17:46:25"
-    },
-    {
-      "id": 2,
-      "title": "두번째 이슈입니다",
-      "isOpen": true,
-      "author": {
-        "userId": "sunny1234",
-        "avatarUrl": "url"
-      },
-      "labels": [
-        
-      ],
-      "createdTimeAt": "2020-06-21 17:46:25",
-      "modifiedTimeAt": "2020-06-21 17:46:25"
-    },
-    {
-      "id": 3,
-      "title": "세번째 이슈입니다",
-      "isOpen": true,
-      "author": {
-        "userId": "sunny1234",
-        "avatarUrl": "url"
-      },
-      "labels": [
-        
-      ],
-      "createdTimeAt": "2020-06-21 17:46:25",
-      "modifiedTimeAt": "2020-06-21 17:46:25"
-    },
-    {
-      "id": 4,
-      "title": "네번째 이슈입니다",
-      "isOpen": true,
-      "author": {
-        "userId": "sunny1234",
-        "avatarUrl": "url"
-      },
-      "labels": [
-        
-      ],
-      "createdTimeAt": "2020-06-21 17:46:25",
-      "modifiedTimeAt": "2020-06-21 17:46:25"
-    }
+  ....
   ],
   "error": null
 }
@@ -100,9 +37,6 @@
 
 #### 응답
 ```json
-// 20200622142625
-// http://localhost:8080/issues/3
-
 {
   "success": true,
   "response": {
