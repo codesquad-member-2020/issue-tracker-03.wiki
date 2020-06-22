@@ -33,10 +33,23 @@
 
 
 
+### 마일스톤
+
+- [마일스톤 목록](#마일스톤-목록)
+- [마일스톤 생성](#마일스톤-생성)
+- [마일스톤 수정](#마일스톤-수정)
+- [마일스톤 삭제](#마일스톤-삭제)
+
+
+
 ### 이슈 라벨
 
 - [이슈 라벨 생성](#이슈에서-라벨-생성)
 - [이슈 라벨 삭제](#이슈에서-라벨-삭제)
+
+
+
+---
 
 
 
@@ -458,14 +471,11 @@
 
 ---
 
-
-
-### 이슈에서 라벨 생성
+### 마일스톤 목록
 
 #### 요청
 
-- POST : `http://15.164.138.255/api/issues/{issueId}?label={labelId}`
-- 어떠한 이슈(issueId)에, 특정 라벨(labelId)을 추가한다는 의미
+- GET :`http://15.164.138.255/api/milestones`
 
 #### 응답
 
@@ -473,21 +483,66 @@
 {
     "success": true,
     "response": {
-        "issueLabelId": 7,
-        "issueId": 1,
-        "labelId": 6
+        "milestones": []
     },
     "error": null
 }
 ```
-- 연결된 issueId, labelId를 반환하고 있습니다.
 
 
-### 이슈에서 라벨 삭제
+
+
+
+### 마일스톤 생성
 
 #### 요청
 
-- DELETE : `http://15.164.138.255/api/issues/{issueId}/labels/{labelId}`
+- POST : `http://15.164.138.255/api/milestones`
+
+- body
+
+  ```json
+  {
+    "name" : "이름",
+    "description" : "설명",
+    "dueDate" : "yyyy-mm-dd"
+  }
+  ```
+
+
+
+#### 응답
+
+ ```json
+{
+    "success": true,
+    "response": {
+        "milestoneId": 1
+    },
+    "error": null
+}
+ ```
+
+
+
+
+
+### 마일스톤 수정
+
+#### 요청
+
+- PUT : `http://15.164.138.255/api/milestones/{id}`
+- Id는 마일스톤의 id를 의미합니다
+
+- body
+
+  ```json
+  {
+      "name" : "수정해주세여?",
+      "description" : "수정",
+      "dueDate" : "2020-12-12"
+  }
+  ```
 
 
 
@@ -503,3 +558,65 @@
 
 
 
+### 마일스톤 삭제
+
+#### 요청
+
+- DELETE : `http://15.164.138.255/api/milestones/{id}`
+
+
+
+#### 응답
+
+```json
+{
+    "success": true,
+    "response": true,
+    "error": null
+}
+```
+
+
+
+
+
+---
+
+
+
+### 이슈에서 라벨 생성
+
+#### 요청
+
+- POST : `http://15.164.138.255/api/issues/{issueId}?label={labelId}`
+- 어떠한 이슈(issueId)에, 특정 라벨(labelId을 추가한다는 의미
+
+#### 응답
+
+```json
+{
+    "success": true,
+    "response": true,
+    "error": null
+}
+```
+
+
+
+### 이슈에서 라벨 삭제
+
+#### 요청
+
+- DELETE : `http://15.164.138.255/api/issues/{issueId}?label={labelId}`
+
+
+
+#### 응답
+
+```json
+{
+    "success": true,
+    "response": true,
+    "error": null
+}
+```
